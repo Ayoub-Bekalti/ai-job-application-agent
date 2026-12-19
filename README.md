@@ -36,8 +36,10 @@ cp .env.example .env
 # Use hex passwords to avoid URI-escaping issues in DATABASE_URL.
 python -c 'import secrets; print(secrets.token_hex(32))'
 # Repeat for all three secrets, then edit .env.
-docker compose up -d --build
-docker compose exec n8n n8n import:workflow --separate --input=/workflows
+docker compose up -d --build --wait db api
+# First run only: import while the n8n server is stopped.
+docker compose run --rm --no-deps --entrypoint n8n n8n import:workflow --separate --input=/workflows
+docker compose up -d --wait --wait-timeout 180 n8n
 ```
 
 Open the API dashboard at http://localhost:8000. Enter your APP_TOKEN, click **Discover jobs**, and inspect the first job. Approve or reject demo materials, download the CV, and see updated metrics. Open http://localhost:5678 to create an n8n owner account locally, inspect the imported workflows, and run discovery manually. All exports are inactive by default. Activate only the schedules you need.
