@@ -25,13 +25,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: docker compose config --quiet
-      - run: docker compose up -d --build --wait
-      - run: docker compose exec -T n8n n8n import:workflow --separate --input=/workflows
+      - run: docker compose up -d --build --wait db api
+      - run: docker compose run --rm --no-deps --entrypoint n8n n8n import:workflow --separate --input=/workflows
       - run: |
-          docker compose exec -T n8n n8n export:workflow --all --output=/tmp/exported.json
-          WORKFLOW_ID=$(docker compose exec -T n8n node -p 'require("/tmp/exported.json").find(w => w.name === "CareerFlow · Discover jobs").id')
-          docker compose exec -T n8n n8n execute --id="$WORKFLOW_ID"
+          docker compose run --rm --no-deps --entrypoint n8n n8n export:workflow --all --output=/home/node/.n8n/ci-exported.json
+          WORKFLOW_ID=$(docker compose run --rm --no-deps --entrypoint node n8n -p 'require("/home/node/.n8n/ci-exported.json").find(w => w.name === "CareerFlow · Discover jobs").id')
+          docker compose run --rm --no-deps --entrypoint n8n n8n execute --id="$WORKFLOW_ID"
           curl --fail -H "X-App-Token: $APP_TOKEN" http://localhost:8000/jobs | python -c "import json,sys; assert len(json.load(sys.stdin))==3"
+      - run: docker compose up -d --wait --wait-timeout 180 n8n
       - run: docker compose logs
         if: always()
       - run: docker compose down -v

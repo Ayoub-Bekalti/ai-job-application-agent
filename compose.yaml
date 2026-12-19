@@ -53,6 +53,12 @@ services:
     volumes: ["n8n:/home/node/.n8n","./workflows:/workflows:ro"]
     depends_on:
       api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:5678/').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 48
+      start_period: 30s
 volumes:
   db:
   n8n:
