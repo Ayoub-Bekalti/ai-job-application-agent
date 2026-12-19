@@ -97,3 +97,9 @@ MIT. This is a portfolio reference implementation, not a hosted commercial servi
 This screenshot is from a documentation viewer generated from actual node positions and connections, not the n8n editor. Reproduce it with `python scripts/capture_workflows.py` after installing Playwright and Chromium.
 
 [Build verification evidence](docs/verification.md)
+
+### Native n8n editor preview
+
+![Imported workflow in the local n8n editor](docs/n8n-editor.png)
+
+Actual capture from an isolated n8n 2.49.9 instance after importing this repository’s workflow. No external credentials or personal data were loaded. Compose targets 3.6.8; see verification notes.
