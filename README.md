@@ -44,6 +44,10 @@ Open the API dashboard at http://localhost:8000. Enter your APP_TOKEN, click **D
 
 > n8n is fair-code licensed, not OSI open-source. This application's own code is MIT. Compose pins the official stable 3.6.8 release; override N8N_VERSION if deploying a different verified compatible image.
 
+## Live dashboard
+
+![Actual local demo dashboard showing reviewed synthetic jobs](docs/dashboard.png)
+
 ## Workflow map
 
 ![Generated workflow diagram](docs/workflow-map.svg)
