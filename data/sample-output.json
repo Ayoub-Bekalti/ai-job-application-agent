@@ -1,0 +1,20 @@
+{
+  "source": "demo",
+  "jobs": [
+    {
+      "title": "Workflow Automation Engineer",
+      "score": 71.4,
+      "state": "review"
+    },
+    {
+      "title": "Senior Process Analyst",
+      "score": 28.6,
+      "state": "review"
+    },
+    {
+      "title": "Graphic Designer",
+      "score": 0.0,
+      "state": "review"
+    }
+  ]
+}

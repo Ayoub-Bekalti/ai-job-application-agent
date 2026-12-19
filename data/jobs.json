@@ -1,0 +1,5 @@
+[
+  {"source":"demo","external_id":"EX-01","title":"Workflow Automation Engineer","company":"Northstar Example","description":"Build n8n workflows integrating APIs, Python, Docker and PostgreSQL. SQL quality checks.","url":"https://example.invalid/jobs/1","recipient":"recruiting@example.invalid"},
+  {"source":"demo","external_id":"EX-02","title":"Senior Process Analyst","company":"Orbit Example","description":"Industrial process improvement, Excel, SQL, quality assurance and supplier analysis.","url":"https://example.invalid/jobs/2","recipient":null},
+  {"source":"demo","external_id":"EX-03","title":"Graphic Designer","company":"Atlas Example","description":"Illustration, Photoshop and brand identity.","url":"https://example.invalid/jobs/3","recipient":null}
+]

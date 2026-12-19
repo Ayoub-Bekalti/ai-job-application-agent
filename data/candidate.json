@@ -1,0 +1,11 @@
+{
+  "name": "Alex Example",
+  "email": "alex@example.invalid",
+  "headline": "Automation Engineer",
+  "skills": ["Python", "n8n", "SQL", "API", "Docker", "Quality Assurance", "PostgreSQL"],
+  "experience": [
+    {"title": "QA Engineer", "company": "Example Manufacturing", "dates": "2022–2025", "bullets": ["Automated regression tests using Python and SQL.", "Built API monitoring workflows with n8n."]}
+  ],
+  "education": ["BEng Industrial Engineering — Example University"],
+  "language": "English"
+}

@@ -1,0 +1,119 @@
+{
+  "name": "CareerFlow \u00b7 Dispatch approved application",
+  "nodes": [
+    {
+      "name": "Run manually",
+      "id": "aec0abe3-dc7d-536b-89bf-83a1f847fd3a",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Select approved job ID",
+      "id": "401273d2-b2f0-5446-a9fb-7ba6f30c12de",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "job-id",
+              "name": "job_id",
+              "value": "",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "name": "Validate explicit selection",
+      "id": "05535ecf-d04e-591f-9135-fd398d64abde",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "const id=$json.job_id; if(!/^[a-f0-9]{32}$/.test(id)) throw new Error('Enter approved job id in Select approved job ID'); return [{json:{job_id:id}}];"
+      },
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "name": "Dispatch once",
+      "id": "a35ca041-7531-5bd4-b19c-8c3a249bf0ac",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "={{ 'http://api:8000/jobs/' + $json.job_id + '/send' }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-App-Token",
+              "value": "={{ $env.APP_TOKEN }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "position": [
+        660,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Select approved job ID",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Select approved job ID": {
+      "main": [
+        [
+          {
+            "node": "Validate explicit selection",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate explicit selection": {
+      "main": [
+        [
+          {
+            "node": "Dispatch once",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false,
+  "pinData": {},
+  "tags": []
+}
