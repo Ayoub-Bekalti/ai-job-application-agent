@@ -95,3 +95,5 @@ MIT. This is a portfolio reference implementation, not a hosted commercial servi
 ![Workflow topology rendered directly from the importable workflow JSON](docs/workflow-topology.png)
 
 This screenshot is from a documentation viewer generated from actual node positions and connections, not the n8n editor. Reproduce it with `python scripts/capture_workflows.py` after installing Playwright and Chromium.
+
+[Build verification evidence](docs/verification.md)
