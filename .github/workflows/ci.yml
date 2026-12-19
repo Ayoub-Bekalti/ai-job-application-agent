@@ -29,7 +29,8 @@ jobs:
       - run: docker compose exec -T n8n n8n import:workflow --separate --input=/workflows
       - run: |
           docker compose exec -T n8n n8n export:workflow --all --output=/tmp/exported.json
-          docker compose exec -T n8n n8n execute --file=/workflows/01-discovery.json
+          WORKFLOW_ID=$(docker compose exec -T n8n node -p 'require("/tmp/exported.json").find(w => w.name === "CareerFlow · Discover jobs").id')
+          docker compose exec -T n8n n8n execute --id="$WORKFLOW_ID"
           curl --fail -H "X-App-Token: $APP_TOKEN" http://localhost:8000/jobs | python -c "import json,sys; assert len(json.load(sys.stdin))==3"
       - run: docker compose logs
         if: always()
