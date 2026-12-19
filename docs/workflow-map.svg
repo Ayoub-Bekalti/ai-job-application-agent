@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="521" viewBox="0 0 1120 521">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#6a849d"/></marker></defs>
+<rect width="100%" height="100%" rx="14" fill="#f3f6fb"/>
+<text x="30" y="40" font-family="sans-serif" font-weight="bold" font-size="26" fill="#192b44">CareerFlow | Workflow exports</text>
+<text x="30" y="68" font-family="sans-serif" font-size="15" fill="#526882">Diagram generated directly from n8n JSON; not an editor screenshot</text>
+<text x="32" y="119" font-family="sans-serif" font-size="14" font-weight="bold" fill="#17816e">CareerFlow · Discover jobs</text>
+<path d="M 360.0 157 L 744.0 157" stroke="#6a849d" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M 718.0 157 L 744.0 157" stroke="#6a849d" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="32.0" y="133" width="328.0" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="196.0" y="162" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Run manually</text>
+<rect x="390.0" y="133" width="328.0" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="554.0" y="162" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Every six hours</text>
+<rect x="748.0" y="133" width="328.0" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="912.0" y="162" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Discover and prepare</text>
+<text x="32" y="223" font-family="sans-serif" font-size="14" font-weight="bold" fill="#17816e">CareerFlow · Follow-up queue</text>
+<path d="M 360.0 261 L 744.0 261" stroke="#6a849d" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M 718.0 261 L 744.0 261" stroke="#6a849d" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="32.0" y="237" width="328.0" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="196.0" y="266" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Run manually</text>
+<rect x="390.0" y="237" width="328.0" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="554.0" y="266" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Weekly review queue</text>
+<rect x="748.0" y="237" width="328.0" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="912.0" y="266" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Get due follow-ups</text>
+<text x="32" y="327" font-family="sans-serif" font-size="14" font-weight="bold" fill="#17816e">CareerFlow · Monitor pipeline</text>
+<path d="M 539.0 365 L 565.0 365" stroke="#6a849d" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="32.0" y="341" width="507.0" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="285.5" y="370" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Run manually</text>
+<rect x="569.0" y="341" width="507.0" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="822.5" y="370" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Pipeline metrics</text>
+<text x="32" y="431" font-family="sans-serif" font-size="14" font-weight="bold" fill="#17816e">CareerFlow · Dispatch approved application</text>
+<path d="M 270.5 469 L 296.5 469" stroke="#6a849d" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M 539.0 469 L 565.0 469" stroke="#6a849d" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M 807.5 469 L 833.5 469" stroke="#6a849d" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="32.0" y="445" width="238.5" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="151.25" y="474" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Run manually</text>
+<rect x="300.5" y="445" width="238.5" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="419.75" y="474" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Select approved job ID</text>
+<rect x="569.0" y="445" width="238.5" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="688.25" y="474" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Validate explicit selection</text>
+<rect x="837.5" y="445" width="238.5" height="48" rx="8" fill="#fff" stroke="#92afc8"/><text x="956.75" y="474" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#192b44">Dispatch once</text>
+</svg>
